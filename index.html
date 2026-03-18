@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consumo de API - Rick and Morty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        
+        <section class="visual-area">
+            <div class="portal-wrapper">
+                <div id="portal-bg" class="portal-bg"></div>
+                
+                <img id="character-img" class="character-img hidden" src="" alt="Personagem da API">
+            </div>
+        </section>
+
+        <section class="info-area">
+            <div class="panel">
+                
+                <div id="screen" class="screen">
+                    <h2 id="screen-title">Status: Aguardando</h2>
+                    <hr>
+                    <div id="screen-content" class="screen-content">
+                        <p>Pressione o botão abaixo para realizar uma requisição GET na API do Rick and Morty.</p>
+                    </div>
+                </div>
+
+                <button id="activate-btn" class="btn">Buscar Personagem Aleatório</button>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
