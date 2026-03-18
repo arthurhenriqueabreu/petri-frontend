@@ -46,4 +46,4 @@ O objetivo principal deste sistema é aplicar na prática os conceitos de **Dese
 - **Injeção Dinâmica:** O HTML é atualizado dinamicamente via `innerHTML` utilizando *Template Literals* para uma interpolação limpa dos dados do objeto.
 
 ## 👨‍💻 Autor
-Desenvolvido por **[Seu Nome/Sobrenome aqui]** Estudante de Análise e Desenvolvimento de Sistemas.
+Desenvolvido por Arthur Henrique Abreu, estudante de Análise e Desenvolvimento de Sistemas.
